@@ -7,7 +7,6 @@ tags: [entiers naturels, théorie des ensembles, Peano, ZF, folles théories des
 excerpt: "C'est quoi un entier naturel ? D'abord une approche intuitive, par le fait de compter, une façon de faire qui tient plus de la folie que des mathématiques."
 permalink: /fr/recherche-maths/construction-fondamentale-entiers-naturels/
 cover: covers/fig-entiers-naturels.png
-en_travaux: true
 ---
 
 <div class="doc-card">
